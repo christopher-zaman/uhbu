@@ -1,0 +1,260 @@
+.speaking-page {
+  --speaking-navy: #08005e;
+  --speaking-heading: var(--heading-color, #040677);
+  --speaking-accent: var(--accent-color, #1acc8d);
+  --speaking-light: #f5f6fc;
+  --speaking-border: #dce0ee;
+
+  background: #fff;
+  color: var(--default-color, #303042);
+  font-family: var(--default-font, 'Poppins', sans-serif);
+}
+
+.speaking-page .hero-content.speaking-hero {
+  background: transparent;
+  color: inherit;
+}
+
+.speaking-page h1,
+.speaking-page h2,
+.speaking-page h3,
+.speaking-page .speaking-tagline {
+  color: var(--speaking-heading);
+  font-family: var(--heading-font, 'Raleway', sans-serif);
+}
+
+.speaking-page h1 {
+  font-size: clamp(2.25rem, 4.6vw, 4rem);
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.speaking-page h2 {
+  font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+  font-weight: 700;
+}
+
+.speaking-page .speaking-hero {
+  background: var(--speaking-navy);
+  color: #fff;
+}
+
+.speaking-page .speaking-hero h1,
+.speaking-page .speaking-hero .speaking-tagline {
+  color: #fff;
+}
+
+.speaking-page .speaking-label {
+  color: var(--speaking-accent);
+  font-weight: 600;
+}
+
+.speaking-page .speaking-roles {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.speaking-page .speaking-tagline {
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+}
+
+.speaking-page .speaking-intro {
+  max-width: 39rem;
+  line-height: 1.75;
+}
+
+.speaking-page .speaking-portrait {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+  margin-inline: auto;
+  border-radius: 0.75rem;
+}
+
+.speaking-page .speaking-hero-button,
+.speaking-page .speaking-form-card .btn-primary {
+  border-radius: 2rem;
+  padding: 0.7rem 1.25rem;
+  font-family: inherit;
+  font-weight: 600;
+}
+
+.speaking-page .speaking-hero-button {
+  background: #fff;
+  border: 1px solid #fff;
+  color: var(--speaking-navy);
+}
+
+.speaking-page .speaking-hero-button:hover {
+  background: var(--speaking-light);
+  border-color: var(--speaking-light);
+  color: var(--speaking-navy);
+}
+
+.speaking-page .speaking-reading-width {
+  max-width: 46rem;
+}
+
+.speaking-page .speaking-bio a {
+  color: var(--speaking-heading);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.speaking-page .speaking-topics {
+  background: var(--speaking-light);
+}
+
+.speaking-page .speaking-topic-card {
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  border: 1px solid var(--speaking-border);
+  border-top: 3px solid var(--speaking-navy);
+  border-radius: 0.625rem;
+  background: #fff;
+}
+
+.speaking-page .speaking-topic-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.speaking-page #speaking-inquiry {
+  scroll-margin-top: calc(var(--header-height, 80px) + 1rem);
+}
+
+.speaking-page .speaking-form-card {
+  width: 100%;
+  max-width: 54rem;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 1px solid var(--speaking-border);
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(8, 0, 94, 0.08);
+}
+
+.speaking-page .speaking-form-card legend {
+  color: var(--speaking-heading);
+  font-family: var(--heading-font, 'Raleway', sans-serif);
+  font-weight: 700;
+}
+
+.speaking-page .speaking-form-card .form-control,
+.speaking-page .speaking-form-card .form-select {
+  min-height: 2.75rem;
+  border-color: var(--speaking-border);
+  font-family: inherit;
+}
+
+.speaking-page .speaking-form-card .form-control:focus,
+.speaking-page .speaking-form-card .form-select:focus {
+  border-color: var(--speaking-navy);
+  box-shadow: 0 0 0 0.2rem rgba(8, 0, 94, 0.15);
+}
+
+.speaking-page .speaking-form-card .btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--speaking-navy);
+  --bs-btn-border-color: var(--speaking-navy);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #0f058b;
+  --bs-btn-hover-border-color: #0f058b;
+  --bs-btn-active-bg: var(--speaking-navy);
+  --bs-btn-active-border-color: var(--speaking-navy);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: var(--speaking-navy);
+  --bs-btn-disabled-border-color: var(--speaking-navy);
+
+  display: block;
+  margin-inline: auto;
+}
+
+.speaking-page a:focus-visible,
+.speaking-page button:focus-visible {
+  outline: 3px solid var(--speaking-heading);
+  outline-offset: 4px;
+}
+
+.speaking-page .speaking-hero a:focus-visible {
+  outline-color: #fff;
+}
+
+@media (max-width: 991.98px) {
+  .speaking-page .speaking-hero {
+    text-align: center;
+  }
+
+  .speaking-page .speaking-intro {
+    margin-inline: auto;
+  }
+
+  .speaking-page .speaking-portrait {
+    max-width: 18rem;
+  }
+}
+
+/* Light treatment for the shared Hero on /speaking */
+.speaking-page section.hero.speaking-hero {
+  --background-color: #f8fbff;
+  --default-color: #444;
+  --heading-color: #040677;
+
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  padding-block: clamp(2.75rem, 5vw, 4.5rem);
+  background: var(--background-color);
+  color: var(--default-color);
+}
+
+.speaking-page section.hero.speaking-hero::before,
+.speaking-page section.hero.speaking-hero .hero-bg,
+.speaking-page section.hero.speaking-hero .hero-waves {
+  display: none;
+}
+
+.speaking-page section.hero.speaking-hero h1 {
+  margin-bottom: 0.75rem;
+  color: var(--heading-color);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.15;
+}
+
+.speaking-page section.hero.speaking-hero .speaking-label {
+  display: block;
+  margin-bottom: 0.75rem;
+  color: #526f24;
+  font-family: var(--default-font, 'Poppins', sans-serif);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.speaking-page section.hero.speaking-hero p {
+  margin: 0 0 0.75rem;
+  color: var(--default-color);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.speaking-page section.hero.speaking-hero .speaking-tagline {
+  color: var(--heading-color);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+}
+
+.speaking-page section.hero.speaking-hero .hero-img img {
+  display: block;
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+  margin-inline: auto;
+  border-radius: 1rem;
+  animation: none;
+}
+
+.speaking-page section.hero.speaking-hero a:focus-visible {
+  outline-color: var(--heading-color);
+}   

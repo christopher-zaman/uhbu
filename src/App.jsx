@@ -54,6 +54,7 @@ import Announcement from './components/Announcement';
 import EmployerLandingPage from './pages/EmployerLandingPage';
 import SiteHeader from './components/SiteHeader';
 import InsideLake from './pages/InsideLake';
+import Speaking from './pages/Speaking';
 
 function App() {
   const location = useLocation();
@@ -132,6 +133,8 @@ function App() {
 
       <Route path="/blog-cms/:slug" element={<BlogPostCMS />} />
       <Route path="/insidelake" element={<InsideLake />} />
+      
+      <Route path="/speaking" element={<Speaking />} />
       
 {/* Create a proper 404 page */}
       <Route path="*" element={<div style={{padding: '3rem'}}>
