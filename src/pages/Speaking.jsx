@@ -6,6 +6,7 @@ import SpeakingInquiryForm from '../components/SpeakingInquiryForm';
 import amandaPortrait from '../assets/img/amanda.webp';
 import '../assets/css/Speaking.css';
 import Hero from '../components/Hero';
+import { usePageSEO } from '../hooks/usePageSEO';
 
 const speakingTopics = [
   {
@@ -41,13 +42,31 @@ const speakingTopics = [
 ];
 
 export default function Speaking() {
+<SEO {...seo} jsonLd={speakerSchema} />
+
+const speakerSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  '@id': `${seo.url}#profile`,
+  url: seo.url,
+  name: seo.title,
+  description: seo.description,
+  mainEntity: {
+    '@type': 'Person',
+    '@id': `${seo.url}#amanda-gaskin`,
+    name: 'Amanda Gaskin',
+    honorificSuffix: 'MSN, APRN',
+    jobTitle: 'Nurse Practitioner and Founder',
+    worksFor: {
+      '@type': 'Organization',
+      name: 'Ultimate Health Direct Primary Care',
+      url: 'https://www.ultimatehealthdpc.com/',
+    },
+  },
+};
   return (
     <>
-      <SEO
-        title="Amanda Gaskin, MSN, APRN | Florida Healthcare Speaker"
-        description="Explore Amanda Gaskin’s speaking topics on women’s health, menopause, preventive care, entrepreneurship, and healthcare leadership."
-        url="https://www.ultimatehealthdpc.com/speaking"
-      />
+      <SEO {...seo} />
 
       <main className="speaking-page">
         <Hero

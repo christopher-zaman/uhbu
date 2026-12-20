@@ -10,6 +10,13 @@ const seoConfig = {
     url: `${HOST}/`,
   },
 
+    "/speaking": {
+    title: "Amanda Gaskin, MSN, APRN | Florida Healthcare Speaker",
+    description:
+      "Explore Amanda Gaskin’s speaking topics on women’s health, menopause, preventive care, entrepreneurship, and healthcare leadership.",
+    url: `${HOST}/speaking`,
+  },
+
   "/membership": {
     title: "Direct Primary Care Membership in Leesburg, FL | Ultimate Health DPC",
     description:
@@ -279,6 +286,8 @@ const seoConfig = {
     url: `${HOST}/blog-cms`,
     noindex: true,
   },
+
+  
 };
 
 export default seoConfig;

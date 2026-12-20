@@ -94,6 +94,7 @@ function NavBar() {
       href: '/meet-us',
       items: [
         { label: 'Meet Us', href: '/meet-us' },
+        { label: 'Speaking & Engagements', href: '/speaking' },
         { label: 'Our Practice', href: '/our-practice' },
         { label: 'Careers', href: '/careers' },
         {

@@ -2,6 +2,7 @@ import React from 'react';
 import ReactMarkdown from 'react-markdown';
 import { Link } from 'react-router-dom';
 import Footer from '../components/Footer';
+import BlogHero from '../components/BlogHero';
 import SEO from '../components/SEO';
 import articleMarkdown from '../content/lipedema-and-menopause.md?raw';
 
@@ -57,24 +58,30 @@ export default function LipedemaAndMenopause() {
         type="article"
         jsonLd={structuredData}
       />
+      <BlogHero
+        backgroundImage={lipedemaPost.image}
+        title={lipedemaPost.title}
+      />
       <section className="section py-5">
         <article className="container">
           <div className="row justify-content-center">
             <div className="col-lg-9 col-xl-8">
               <header className="mb-4">
-                <h1>{lipedemaPost.title}</h1>
                 <p className="mb-1">
                   By <Link to={authorPath}>Amanda Gaskin, MSN, APRN</Link> | Menopause Care Professional
                 </p>
                 <p className="text-muted">Ultimate Health Direct Primary Care</p>
               </header>
-              <ReactMarkdown components={markdownComponents}>{article}</ReactMarkdown>
-              <p className="mb-4">
-                <Link to="/contact#contact" className="btn btn-outline-primary">
-                  Schedule a Women's Health Consultation
-                </Link>
-              </p>
-              <ReactMarkdown>{referencesHeading + references}</ReactMarkdown>
+              <hr />
+              <div className="lead">
+                <ReactMarkdown components={markdownComponents}>{article}</ReactMarkdown>
+                <p className="mb-4">
+                  <Link to="/contact#contact" className="btn btn-outline-primary">
+                    Schedule a Women's Health Consultation
+                  </Link>
+                </p>
+                <ReactMarkdown>{referencesHeading + references}</ReactMarkdown>
+              </div>
             </div>
           </div>
         </article>
