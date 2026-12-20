@@ -162,15 +162,37 @@ function Footer() {
           <div className="col-lg-4 col-md-6 footer-about">
             <h3>Hours</h3>
             <div className="footer-contact">
-              <ul className="list-unstyled" itemScope itemType="https://schema.org/Organization">
-                <meta itemProp="name" content="Ultimate Health DPC" />
-                <li itemProp="openingHours" content="Mo 00:00-23:59">Monday: Open 24 Hours</li>
-                <li itemProp="openingHours" content="Tu 00:00-23:59">Tuesday: Open 24 Hours</li>
-                <li itemProp="openingHours" content="We 00:00-23:59">Wednesday: Open 24 Hours</li>
-                <li itemProp="openingHours" content="Th 00:00-23:59">Thursday: Open 24 Hours</li>
-                <li itemProp="openingHours" content="Fr 00:00-23:59">Friday: Open 24 Hours</li>
-                <li itemProp="openingHours" content="Sa 00:00-23:59">Saturday: Open 24 Hours</li>
-                <li itemProp="openingHours" content="Su Closed">Sunday: Closed</li>
+              <ul
+                className="list-unstyled"
+                itemScope
+                itemType="https://schema.org/LocalBusiness"
+              >
+                <meta
+                  itemProp="name"
+                  content="Ultimate Health DPC"
+                />
+
+                <li itemProp="openingHours" content="Mo 08:30-17:00">
+                  Monday: 8:30 AM – 5:00 PM
+                </li>
+
+                <li itemProp="openingHours" content="Tu 08:30-17:00">
+                  Tuesday: 8:30 AM – 5:00 PM
+                </li>
+
+                <li itemProp="openingHours" content="We 08:30-17:00">
+                  Wednesday: 8:30 AM – 5:00 PM
+                </li>
+
+                <li>Thursday: Closed</li>
+
+                <li itemProp="openingHours" content="Fr 09:00-17:00">
+                  Friday: 9:00 AM – 5:00 PM
+                </li>
+
+                <li>Saturday: Closed</li>
+
+                <li>Sunday: Closed</li>
               </ul>
             </div>
           </div>

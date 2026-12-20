@@ -14,6 +14,9 @@ import afterImage from '../assets/img/hormone-therapy-2.jpg';
 import bannerMobile from '../assets/mobile-banners/hormone-therapy.webp';
 import { usePageSEO } from '../hooks/usePageSEO';
 import SEO from '../components/SEO';
+import TreatmentPricing from "../components/TreatmentPricing";
+import { hormonePricing } from "../config/treatmentPricing";
+
 
 function HormoneTherapy() {
   const seo = usePageSEO();
@@ -62,6 +65,14 @@ function HormoneTherapy() {
             
         image={contentImage}
         />
+
+        {/* Hormone Treatment Pricing */}
+        <TreatmentPricing
+          title="Hormone Therapy Pricing"
+          subtitle="Explore our consultation, lab review, and hormone pellet pricing."
+          treatments={hormonePricing}
+        />
+        
         <MultiFeatureSection
   sections={[
     {

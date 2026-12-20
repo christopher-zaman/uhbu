@@ -17,6 +17,8 @@ import SEO from '../components/SEO';
 import { usePageSEO } from '../hooks/usePageSEO';
 import PrimaryCTA from '../components/PrimaryCTA';
 import ConversionBlock from "../components/ConversionBlock";
+import TreatmentPricing from "../components/TreatmentPricing";
+import { weightLossPricing } from "../config/treatmentPricing";
 
 function WeightLoss() {
   const seo = usePageSEO();
@@ -123,6 +125,14 @@ function WeightLoss() {
         ]}
         image={contentImage}
         />
+
+        {/* Medical Weight Loss Pricing */}
+        <TreatmentPricing
+          title="Medical Weight Loss Pricing"
+          subtitle="Weekly pricing for our medical weight loss treatment options."
+          treatments={weightLossPricing}
+        />
+
         <MultiFeatureSection
         sections={[
         {

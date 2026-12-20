@@ -31,9 +31,9 @@ function HomepageTestimonials({ reviews = [] }) {
         <div className="google-rating-inner">
             <span className="google-logo">G</span>
             <div className="google-rating-text">
-            <strong>4.9</strong>
+            <strong>5.0</strong>
             <span className="stars">★★★★★</span>
-            <span className="review-count">(100+ Google Reviews)</span>
+            <span className="review-count">(245 Google Reviews)</span>
             </div>
         </div>
         </a>
